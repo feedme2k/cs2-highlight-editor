@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-labelledby="title">
+  <title id="title">Play the full edit on YouTube. Illustrated timeline of spectator, player and replay footage.</title>
+  <rect width="1000" height="232" rx="18" fill="#10151b"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="700">
+    <circle cx="68" cy="77" r="33" fill="#daff58"/>
+    <path fill="#10151b" d="M60 61l25 16-25 16z"/>
+    <text x="119" y="86" font-size="27" fill="#fff">Watch the edit</text>
+    <text x="36" y="153" font-size="23" fill="#b8c5d0">03:33  /  1080p60</text>
+    <text x="36" y="187" font-size="18" letter-spacing="3" fill="#daff58">YOUTUBE</text>
+    <path d="M339 32v168" stroke="#384450"/>
+    <path d="M377 32v14M388 32v6M399 32v6M410 32v6M421 32v14M432 32v6M443 32v6M454 32v6M465 32v14M476 32v6M487 32v6M498 32v6M509 32v14M520 32v6M531 32v6M542 32v6M553 32v14M564 32v6M575 32v6M586 32v6M597 32v14M608 32v6M619 32v6M630 32v6M641 32v14M652 32v6M663 32v6M674 32v6M685 32v14M696 32v6M707 32v6M718 32v6M729 32v14M740 32v6M751 32v6M762 32v6M773 32v14M784 32v6M795 32v6M806 32v6M817 32v14M828 32v6M839 32v6M850 32v6M861 32v14M872 32v6M883 32v6M894 32v6M905 32v14M916 32v6M927 32v6M938 32v6M949 32v14M960 32v6" stroke="#798692" stroke-width="2"/>
+    <rect x="376" y="63" width="114" height="57" rx="6" fill="#94b7ed"/>
+    <rect x="496" y="63" width="300" height="57" rx="6" fill="#daff58"/>
+    <rect x="802" y="63" width="162" height="57" rx="6" fill="#ffac80"/>
+    <g font-size="21" text-anchor="middle" fill="#10151b">
+      <text x="433" y="99">WIDE</text>
+      <text x="646" y="99">PLAYER POV</text>
+      <text x="883" y="99">REPLAY</text>
+    </g>
+    <rect x="376" y="126" width="588" height="42" rx="5" fill="#273342"/>
+    <path d="M383 144v6M389 139v16M395 143v8M401 137v20M407 131v32M413 141v12M419 135v24M425 142v10M431 144v6M437 140v14M443 130v34M449 137v20M455 145v4M461 142v10M467 143v8M473 144v6M479 139v16M485 143v8M491 137v20M497 131v32M503 141v12M509 135v24M515 142v10M521 144v6M527 140v14M533 130v34M539 137v20M545 145v4M551 142v10M557 143v8M563 144v6M569 139v16M575 143v8M581 137v20M587 131v32M593 141v12M599 135v24M605 142v10M611 144v6M617 140v14M623 130v34M629 137v20M635 145v4M641 142v10M647 143v8M653 144v6M659 139v16M665 143v8M671 137v20M677 131v32M683 141v12M689 135v24M695 142v10M701 144v6M707 140v14M713 130v34M719 137v20M725 145v4M731 142v10M737 143v8M743 144v6M749 139v16M755 143v8M761 137v20M767 131v32M773 141v12M779 135v24M785 142v10M791 144v6M797 140v14M803 130v34M809 137v20M815 145v4M821 142v10M827 143v8M833 144v6M839 139v16M845 143v8M851 137v20M857 131v32M863 141v12M869 135v24M875 142v10M881 144v6M887 140v14M893 130v34M899 137v20M905 145v4M911 142v10M917 143v8M923 144v6M929 139v16M935 143v8M941 137v20M947 131v32M953 141v12M959 135v24" stroke="#a5b7c7" stroke-width="3"/>
+    <rect x="740" y="174" width="224" height="33" rx="5" fill="#37584f"/>
+    <text x="852" y="197" fill="#defff3" text-anchor="middle" font-size="17" letter-spacing="1">TEAM COMMS</text>
+    <path d="M751 25h24l-12 14zM763 35v175" stroke="white" stroke-width="2" fill="white"/>
+  </g>
+</svg>
