@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS2 Highlight Editor"
+  short_description: "Plan, edit and review CS2 highlights from demos"
+  default_prompt: "Use $cs2-highlight-editor to plan a highlight edit from the supplied demos and recordings."
