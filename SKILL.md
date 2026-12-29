@@ -1,34 +1,54 @@
 ---
 name: cs2-highlight-editor
-description: Edit Counter-Strike 2 highlights from match demos and gameplay recordings. Use for selecting plays, capturing spectator angles, syncing team comms with game audio, and reviewing or exporting an edited video.
+description: Plan, capture, edit and verify Counter-Strike 2 (CS2) highlights, fragmovies and funny moments from FACEIT demos, Steam Replay and voice chat. Для отбора фейлов и реакций, монтажа под музыку или диалог, синхронизации POV, игрового звука и субтитров, проверки и выпуска.
 ---
 
-# Edit CS2 highlights
+# CS2 Highlight Editor
 
-Work from available demos, recordings, and the user's delivery requirements. Treat a demo as a source for camera coverage and match events. Use recorded commentary or team comms only when available and cleared for the intended audience.
+Работай на запрошенном этапе. По одним демкам можно отобрать моменты и спланировать съёмку. Для монтажа проверь снятые дубли, звук, графику и выбранный мастер. Сохрани исходники и утверждённые решения. Анализ или экспорт сам по себе не даёт разрешения запускать CS2, менять настройки, отправлять или публиковать материалы.
 
-## Pick the plays
+## Выбери тип монтажа
 
-- Log each candidate by round, player, decisive event, and demo tick or source timestamp. Include the setup, payoff, and any reaction worth keeping. Verify outcomes and player attribution against the demo or HUD.
-- Rank clips by how quickly a viewer can understand the stakes and how clearly the play resolves. A short sequence that explains the decision and shows the result can carry more than a longer sequence of disconnected eliminations.
-- Keep enough context to explain a rotation, utility setup, or clutch. Use an establishing angle if it shows useful information such as routes or positions. Save the payoff for the main angle.
+- **Юмористическая нарезка.** Начни с [FACEITCOM](references/faceitcom.md). Ищи и от события к голосу, и от реплики к действию. Покажи, чего игрок ждал, что произошло и как на это ответили. Ритм задают речь и паузы. Когда в живом Steam Replay всё понятно, сохрани непрерывный кадр и его звук.
+- **Командный фрагмуви.** Пройди демки всей команды, собери основную часть под музыку, затем сделай тизер из её сцен. [ECLIPSE](references/eclipse.md) показывает передачу POV и игру в дыму, [COLORS](references/colors.md) — работу с камерой, графикой и двумя музыкальными главами.
+- **Точечная правка.** Зафиксируй принятый мастер и границы изменения. Проверь [неизменность остального фильма](references/delivery.md#точечная-правка). Тайминги, графика и язык каждого примера относятся к конкретному выпуску.
 
-## Capture and sync
+## Отбор и синхронизация
 
-- Capture the decisive action in the player's POV, with enough footage before and after it to adjust the cut. Preserve the full final action and give its outcome time to register before changing angles.
-- Add a spectator angle or another player's POV when it reveals information the main POV cannot show. Use spectator X-ray only in demo playback. Make replay or opposing POV easy to identify with a restrained visual cue and keep the scene readable, especially around smoke and shadows.
-- Align demo and recording with shared cues such as a matching shot, utility detonation, or round-end signal. Check a second cue later in the take to catch drift. Recheck alignment after camera changes and any speed edits.
-- Record or preserve game audio and comms as separate tracks when the sources allow it. If the only usable comms are baked into a gameplay recording, avoid layering competing copies of the same gunfire or ambience.
+[Демки, Steam Replay, матчи без записи и отбор](references/sources.md)
 
-## Cut and mix
+- Для командной подборки проверь [все раунды и POV своих](references/sources.md#отбор), включая игру после смерти автора записи. Steam Replay даёт голоса и исходный взгляд. Отсутствие момента в записи не исключает его из отбора по демке.
+- В карточке укажи раунд, героя, тики или таймкоды, завязку, развязку и реакцию. Проверь состав и исход по демо или HUD. Выбирай моменты, в которых зритель быстро понимает ставки, решение и результат. Сохрани контекст ротации, гранаты или клатча.
+- Разведи тики демо, PTS записи, кадры дубля и фильма. Сопоставь несколько общих событий в разных частях записи, проверь дрейф и разрывы. Повтори после смены камеры или скорости. Сохрани раздельные дорожки, где они есть. В смешанном звуке избегай удвоения выстрелов и фона.
 
-- Build a clear sequence of setup, action, and payoff. Let a reaction continue over relevant game footage after the payoff. If it needs more time, try a purposeful replay at normal speed. Use slow motion when requested or when it helps viewers read a fast action.
-- Use a consistent, brief transition to distinguish a new round from an angle change within the same play. Trim end-of-match screens, menus, and idle footage unless they give needed context.
-- Place musical accents on confirmed gameplay events. Cut or change tracks at a musical phrase boundary when momentum drops. Keep real game transients audible and dip music under speech. Check the transition into and out of comms for gaps, clipping, and duplicate game sound.
-- Caption reactions and calls that add context, especially when masked by game audio. Time text to the utterance and verify wording by listening. Attribute speech only when the speaker is known. Keep captions and other overlays clear of the crosshair, kill feed, and key HUD information.
+## Съёмка
 
-## Verify and deliver
+Проверь [статус Steam и уведомления](references/capture.md#статус-steam-и-уведомления) до запуска игры для съёмки. Меняй статус только по поручению пользователя.
 
-- Review a rendered preview with sound at normal speed. Scrub decisive frames and shot changes to catch truncated action, accidental UI, camera collisions, and out-of-sync shots. Read captions at the smallest intended viewing size.
-- Derive requested delivery versions from the same approved edit. Choose codec, resolution, and bitrate for the target and keep the intended frame rate. If a size limit applies, budget for audio and container overhead, then verify actual file size.
-- Check the rendered files for duration, resolution, frame rate, audio, and playback through the ending. Report the variants and flag gaps in source coverage or speaker attribution that affect the edit.
+[Фоновые дубли CS Demo Manager, частота для замедления, библиотека и маршруты](references/capture.md)
+
+Снимай решающее действие в POV игрока с запасом по обе стороны. Для [сцены со смоком](references/edit.md#когда-дым-решает-раунд) реши, что зритель должен знать до выстрела. Для [двух героев одного раунда](references/edit.md#одновременные-действия-своих) сними обе перспективы на общем интервале тиков. До длинной записи проверь [движение, тени и конец раунда](references/capture.md#частота-и-качество).
+
+## Cinematic cameras
+
+- For a shot that turns with a player, prefer Attach in cs.chrono Cinematic when available. Start just above and behind the right shoulder, or use the right hand for a close weapon angle. Choose which of pitch, yaw, and roll the camera inherits, and recheck the path after switching attachment points. Capture the take before closing the editor. Scene presets save settings, and camera keys are session-only. [cs.chrono Cinematic guide](https://cschrono.com/docs/cinematic)
+- With HLAE, keyframe a reusable flythrough in `mirv_campath` and save it as XML. Keep the source keyframes with the map version and the demo tick or event that anchors the start. When reusing the route, load it in the target setup, align the start, and preview the full path against the map geometry. [HLAE CS2 command](https://doc.hlae.site/commands/AfxHookSource2/mirv_campath) · [Path saving, loading, and timing](https://doc.hlae.site/commands/AfxHookSource/mirv_campath)
+- For a broadcast with LHM, use Scout Cinematic for round intros and Action Cinematics for event-based flythroughs such as a site execute or a key smoke. [LHM Scout Cinematic](https://lhm.gg/features/scout-ai)
+- With stock CS2, stage a route in an offline demo using the spectator free camera. Save camera positions, angles, and FOV with the corresponding demo ticks. For an orbit around frozen action, hold the demo tick and advance the camera independently, capturing one frame per camera step if needed.
+- Frame the shooter and the line of fire so the intended target and outcome stay readable. Check doorways and fast turns in the actual take. Use whole captured frames on flythroughs where blending or optical flow doubles moving players. If the edit needs an isolated kill feed, use native notifications from the captured footage and sync them to the confirmed kill ticks.
+
+## Монтаж и звук
+
+[Тизер, музыкальные акценты, серии, клатчи, HUD и реакции](references/edit.md)
+
+- В музыкальном монтаже [собери вход в первый бой](references/edit.md#порядок-и-музыка) вместе с началом трека. Подведи взгляд к действию через ориентир, деталь и движение камеры. Проверь темп до второго боя включительно.
+- Различай смену POV, повтор и новый раунд. Снимай метку POV в кадре смены наблюдаемого игрока. Сохрани ожидание или TAB, если на них держится шутка. Проверь оружие, ленту, прицел и счёт до и после попадания.
+- Игровой звук следует видимой камере. Для другого ракурса из Steam бери только речь и смех. На разделённом экране выбери один источник игры. [Как проверить микс и подписи](references/edit.md#голоса-и-микс).
+- Привяжи музыкальные акценты к подтверждённым событиям. Меняй трек на границе фразы. Оставь слышимыми игровые атаки, приглуши музыку под речь, проверь стыки, паузы, эхо и перегруз. Для длинной реакции подбери связанное продолжение или осмысленный повтор в 1×.
+- Используй музыку и голоса с учётом разрешений для выбранной аудитории. Проверь цитаты на слух и подписывай только подтверждённых говорящих. Синхронизируй титры с фразами, не перекрывай прицел, ленту и важную часть HUD.
+
+## Приёмка
+
+[Покадровая проверка, A/B и частичная замена](references/delivery.md) · [Проверка SRT по сценам](references/delivery.md#проверка-субтитров) · [Выбор мастера, обложка, описание и субтитры для YouTube](references/delivery.md#youtube)
+
+Посмотри экспорт со звуком в 1× до конца. Покадрово проверь решающие действия, непрерывность камер, случайный интерфейс и синхрон. Оцени титры на самом маленьком целевом экране. Выпускай версии от одного согласованного мастера. Проверь формат, fps, длительность, аудио и фактический размер с учётом лимита. Назови файлы, выполненные проверки, пробелы исходников и оставшиеся сомнения.

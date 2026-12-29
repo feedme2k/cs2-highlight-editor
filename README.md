@@ -2,7 +2,7 @@
 
 # CS2 Highlight Editor
 
-**Turn Counter-Strike 2 demos and recordings into a highlight reel with Codex.**
+**Turn CS2 demos, game recordings and team comms into a fragmovie or a comedy edit with Codex.**
 
 [Install](#install) · [Get started](#get-started) · [Example prompts](#example-prompts) · [Sample edit plan](#sample-edit-plan)
 
@@ -11,6 +11,22 @@
 **[Watch the full edit on YouTube](https://youtu.be/HYYg4lt1_AI)** &nbsp; · &nbsp; 3:33 &nbsp; · &nbsp; 1080p60 &nbsp; · &nbsp; Russian team comms
 
 </div>
+
+The linked 1080p example is an earlier film. See [FACEITCOM](references/faceitcom.md) for a comedy edit built around team calls, mistakes and reactions. The 1440p60 case studies cover [COLORS](references/colors.md) and [ECLIPSE](references/eclipse.md).
+
+## Практика монтажа CS2
+
+Вызови `$cs2-highlight-editor` и укажи, на каком этапе нужна помощь. По демкам можно составить шот-лист с тиками. Для фильма нужны снятые планы или отдельное поручение на съёмку. Материалы конкретного проекта в навык не входят.
+
+| Задача | С чего начать |
+| --- | --- |
+| «Собери смешные моменты. Как показать фейл с флешками, чтобы было понятно, над чем смеются?» | [FACEITCOM. От событий и войса до шутки в кадре](references/faceitcom.md) |
+| «Среди этих демок две без Steam. Найди редкие моменты наших и отметь, где реально слышна реакция» | [Источники, сокращённый список и привязка звука](references/sources.md) |
+| «Спланируй заход за плечо и замедление до 0,2× для 60p» | [Съёмка и камера](references/capture.md) · [Cinematic cameras](SKILL.md#cinematic-cameras) |
+| «Собери тизер без развязок, удержи ленту при смене POV и дай услышать ответ команды» | [Монтаж, графика и звук](references/edit.md) |
+| «Один игрок забирает двоих, второй завершает раунд. Когда передать ему кадр? А если они стреляют одновременно?» | [Два решения из ECLIPSE с таймкодами](references/eclipse.md) · [Синхронизация POV](references/edit.md#одновременные-действия-своих) |
+| «Вернёмся к предыдущей версии. Подготовь обложки, описание и английские субтитры» | [Проверка мастера и выпуск на YouTube](references/delivery.md#youtube) |
+| «Меняем только середину интро. Покажи A/B и проверь, что звук и остальной фильм не изменились» | [Проверка и версии](references/delivery.md) · [Пример COLORS](references/colors.md) |
 
 > **[Jump to the final duel at 3:19](https://youtu.be/HYYg4lt1_AI?t=199)**
 > Watch the last shot land in player POV. The edit then cuts to the opponent’s view with X-ray, giving the team reaction time to finish at normal speed.
@@ -61,6 +77,15 @@ Open that project in Codex. The skill instructions live in [SKILL.md](SKILL.md).
 
 ## Example prompts
 
+**Build a comedy cut**
+
+```text
+$cs2-highlight-editor Найди смешные эпизоды во всех приложенных демках
+и записях войса. Для каждого дай таймкод, завязку, видимый исход и ответ.
+Отметь, где хватит Steam Replay, где нужен другой POV и какой звук оставить.
+Отдельно перечисли сцены, которым не хватает контекста.
+```
+
 **Shortlist a session**
 
 ```text
@@ -94,6 +119,17 @@ $cs2-highlight-editor Export the approved edit as a 1080p master and
 a shareable MP4 under 80 MB. Preserve the source frame rate and verify
 duration, audio playback, and actual file size in both exports.
 ```
+
+## Check a subtitle track
+
+Use the read-only [SRT checker](scripts/check_srt.py) with Python 3.9+ from the skill folder. It flags numbering, timing and overlap issues. Supply the final edit list to catch captions spilling into another scene.
+
+```sh
+python scripts/check_srt.py film.en.srt
+python scripts/check_srt.py film.en.srt --scenes scenes.csv --fps 60
+```
+
+Use UTF-8 and a CSV header of `start_frame,end_frame_exclusive`. Count frames from zero. The end frame belongs to the next interval. Review intentional dialogue bridges by ear. [Timing examples and exit codes](references/delivery.md#проверка-субтитров)
 
 ## Sample edit plan
 
