@@ -14,6 +14,8 @@
 
 The linked 1080p example is an earlier film. See [FACEITCOM](references/faceitcom.md) for a comedy edit built around team calls, mistakes and reactions. The 1440p60 case studies cover [COLORS](references/colors.md) and [ECLIPSE](references/eclipse.md).
 
+[Watch the five flashes from the other team’s POV at 4:20](https://youtu.be/yUhhByCIPmE?t=260) · [See the 1 ms scoreboard joke at 4:50](https://youtu.be/yUhhByCIPmE?t=290) · English subtitles available
+
 ## Практика монтажа CS2
 
 Вызови `$cs2-highlight-editor` и укажи, на каком этапе нужна помощь. По демкам можно составить шот-лист с тиками. Для фильма нужны снятые планы или отдельное поручение на съёмку. Материалы конкретного проекта в навык не входят.
