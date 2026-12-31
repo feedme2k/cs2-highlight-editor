@@ -16,7 +16,7 @@ The linked 1080p example is an earlier film. See [FACEITCOM](references/faceitco
 
 **[Watch THE MOON](https://youtu.be/_1Iyrf2wR_c)** · 1440p60 · English subtitles. Follow [two flashes into two duels at 0:38](https://youtu.be/_1Iyrf2wR_c?t=38) or [watch the final four kills at 2:21](https://youtu.be/_1Iyrf2wR_c?t=141). The song runs uninterrupted across 17 rounds from six matches.
 
-[Watch the five flashes from the other team’s POV at 4:20](https://youtu.be/yUhhByCIPmE?t=260) · [See the 1 ms scoreboard joke at 4:50](https://youtu.be/yUhhByCIPmE?t=290) · English subtitles available
+**[Watch FACEITCOM #1](https://youtu.be/yUhhByCIPmE)** · English subtitles. Listen to [the question at 0:36 and the pause before the reply](https://youtu.be/yUhhByCIPmE?t=36). Hear [the request at 2:13](https://youtu.be/yUhhByCIPmE?t=133), then catch the pop on the kill feed at 2:18. Watch [five flashes from the other team’s POV at 4:20](https://youtu.be/yUhhByCIPmE?t=260) and [the 1 ms scoreboard joke at 4:50](https://youtu.be/yUhhByCIPmE?t=290).
 
 ## Практика монтажа CS2
 
@@ -27,6 +27,8 @@ The linked 1080p example is an earlier film. See [FACEITCOM](references/faceitco
 | «Сохрани трек целиком. Как связать интро с первым выстрелом и показать, кто дал две флешки?» | [THE MOON. Визуальный мотив, командная игра и попадания в музыку](references/the-moon.md) |
 | «У каждого героя есть своя аватарка? Покажи карточки прямо из монтажа» | [Сверка состава, исходников и кадров](references/delivery.md#карточки-игроков) |
 | «Собери смешные моменты. Как показать фейл с флешками, чтобы было понятно, над чем смеются?» | [FACEITCOM. От событий и войса до шутки в кадре](references/faceitcom.md) |
+| «Когда дать короткий чпок, а когда оставить паузу, выстрел или смех?» | [Звук в комедии. 16 сцен с таймкодами и приёмы для CS2](references/comedy-sound.md) |
+| «Фраза оборвалась в записи или мы её вырезали? Проверь, что пропало до ответа» | [Сверка склеек и исходной речи на Anubis](references/faceitcom.md#проверка-вырезанных-реплик) |
 | «Среди этих демок две без Steam. Найди редкие моменты наших и отметь, где реально слышна реакция» | [Источники, сокращённый список и привязка звука](references/sources.md) |
 | «Спланируй заход за плечо и замедление до 0,2× для 60p» | [Съёмка и камера](references/capture.md) · [Cinematic cameras](SKILL.md#cinematic-cameras) |
 | «Собери тизер без развязок, удержи ленту при смене POV и дай услышать ответ команды» | [Монтаж, графика и звук](references/edit.md) |
@@ -124,6 +126,15 @@ gunfire, and UI frames that should be trimmed.
 $cs2-highlight-editor Export the approved edit as a 1080p master and
 a shareable MP4 under 80 MB. Preserve the source frame rate and verify
 duration, audio playback, and actual file size in both exports.
+```
+
+## Check dialogue cuts
+
+The [voice cut checker](scripts/check_voice_cuts.py) lists skipped and revisited sections of the original recording. Add marked lines or laughter to catch missing replies and clipped endings. Use Python 3.9+ from the skill folder. [CSV examples and a 3.98-second gap in FACEITCOM](references/faceitcom.md#проверка-вырезанных-реплик)
+
+```sh
+python scripts/check_voice_cuts.py cuts.csv
+python scripts/check_voice_cuts.py cuts.csv --marks marks.csv
 ```
 
 ## Check player cards
