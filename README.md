@@ -12,7 +12,9 @@
 
 </div>
 
-The linked 1080p example is an earlier film. See [FACEITCOM](references/faceitcom.md) for a comedy edit built around team calls, mistakes and reactions. The 1440p60 case studies cover [COLORS](references/colors.md) and [ECLIPSE](references/eclipse.md).
+The linked 1080p example is an earlier film. See [FACEITCOM](references/faceitcom.md) for a comedy edit built around team calls, mistakes and reactions. The 1440p60 case studies cover [COLORS](references/colors.md), [ECLIPSE](references/eclipse.md) and [THE MOON](references/the-moon.md).
+
+**[Watch THE MOON](https://youtu.be/_1Iyrf2wR_c)** · 1440p60 · English subtitles. Follow [two flashes into two duels at 0:38](https://youtu.be/_1Iyrf2wR_c?t=38) or [watch the final four kills at 2:21](https://youtu.be/_1Iyrf2wR_c?t=141). The song runs uninterrupted across 17 rounds from six matches.
 
 [Watch the five flashes from the other team’s POV at 4:20](https://youtu.be/yUhhByCIPmE?t=260) · [See the 1 ms scoreboard joke at 4:50](https://youtu.be/yUhhByCIPmE?t=290) · English subtitles available
 
@@ -22,6 +24,8 @@ The linked 1080p example is an earlier film. See [FACEITCOM](references/faceitco
 
 | Задача | С чего начать |
 | --- | --- |
+| «Сохрани трек целиком. Как связать интро с первым выстрелом и показать, кто дал две флешки?» | [THE MOON. Визуальный мотив, командная игра и попадания в музыку](references/the-moon.md) |
+| «У каждого героя есть своя аватарка? Покажи карточки прямо из монтажа» | [Сверка состава, исходников и кадров](references/delivery.md#карточки-игроков) |
 | «Собери смешные моменты. Как показать фейл с флешками, чтобы было понятно, над чем смеются?» | [FACEITCOM. От событий и войса до шутки в кадре](references/faceitcom.md) |
 | «Среди этих демок две без Steam. Найди редкие моменты наших и отметь, где реально слышна реакция» | [Источники, сокращённый список и привязка звука](references/sources.md) |
 | «Спланируй заход за плечо и замедление до 0,2× для 60p» | [Съёмка и камера](references/capture.md) · [Cinematic cameras](SKILL.md#cinematic-cameras) |
@@ -120,6 +124,15 @@ gunfire, and UI frames that should be trimmed.
 $cs2-highlight-editor Export the approved edit as a 1080p master and
 a shareable MP4 under 80 MB. Preserve the source frame rate and verify
 duration, audio playback, and actual file size in both exports.
+```
+
+## Check player cards
+
+Use the [card checker](scripts/check_cards.py) with Python 3.9+ and Pillow. It compares an independent list of featured players with the actual card inputs. With FFmpeg it can also extract a frame for each introduction from the rendered film. [CSV fields and review steps](references/delivery.md#карточки-игроков)
+
+```sh
+python scripts/check_cards.py heroes.csv cards.csv
+python scripts/check_cards.py heroes.csv cards.csv --video film.mp4 --frames-dir review-cards
 ```
 
 ## Check a subtitle track
